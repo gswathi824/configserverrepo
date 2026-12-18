@@ -1,4 +1,4 @@
-greeting: "Hello Dev"
+greetings: "Loans QA loading"
 spring:
   rabbitmq:
     host: localhost
