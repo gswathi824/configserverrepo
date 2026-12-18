@@ -2,6 +2,6 @@ greeting: "Hello Dev"
 spring:
   rabbitmq:
     host: localhost
-    port: 5672
+    port: 5600
     username: guest
     password: guest
